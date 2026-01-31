@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Roboto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px;
+  background: #eee;
+}
+
+.header h2 {
+  font-size: 42px;
+  font-weight: 600;
+  font-family: "Courier New";
+}
+
+select {
+  width: 120px;
+  padding: 5px;
+  border-radius: 4px;
+  color: #030200;
+  font-size: 23px;
+}

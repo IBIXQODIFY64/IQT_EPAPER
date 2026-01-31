@@ -1,0 +1,19 @@
+.sub-list {
+  list-style: none;
+}
+
+.sub-list-item {
+  background-color: #eee;
+  padding: 25px;
+  border-radius: 25px;
+}
+
+.sub-list-item h2 {
+  color: #f13349;
+  font-size: 35px;
+}
+
+.sub-list-item p {
+  color: #000;
+  font-size: 25px;
+}
